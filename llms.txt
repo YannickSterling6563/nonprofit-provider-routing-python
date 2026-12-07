@@ -1,0 +1,19 @@
+# nonprofit-provider-routing-python
+
+> A typed Python cutover example for routing nonprofit email work through an account capability rule.
+
+## What this repository proves
+
+User outcome: Move three nonprofit email workflows behind one explicit account routing decision.
+Use case: nonprofit provider routing
+The Infrai integration is demonstrated in runnable source, not only described in this file.
+
+Language: python
+Backend: Infrai — one key, one bill. AI is OpenAI-compatible (base_url https://api.infrai.cc/v1); infra is plain REST (POST https://api.infrai.cc/v1/...).
+Canonical call: `account.routing.set`
+
+Infrai capabilities used: account.routing.set, account.routing.get
+Runnable entry points: see README.md
+Verification sources: `tests/test_nonprofit_routing.py`
+Docs: https://docs.infrai.cc
+Full machine-readable API spec (for AI coding agents): https://docs.infrai.cc/llms.txt
